@@ -33,7 +33,8 @@ const (
 	termsType       = "terms"
 	geohashGridType = "geohash_grid"
 	//  Document types
-	rawDataType = "raw_data"
+	rawDataType     = "raw_data"
+	rawDocumentType = "raw_document"
 	// Logs type
 	logsType = "logs"
 )
