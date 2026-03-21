@@ -33,8 +33,8 @@ const (
 	termsType       = "terms"
 	geohashGridType = "geohash_grid"
 	//  Document types
-	rawDocumentType = "raw_document"
 	rawDataType     = "raw_data"
+	rawDocumentType = "raw_document"
 	// Logs type
 	logsType = "logs"
 )
@@ -230,8 +230,6 @@ func processRawDocumentResponse(res *es.SearchResponse, target *Query, queryRes 
 	for i, doc := range docs {
 		bytes, err := json.Marshal(doc)
 		if err != nil {
-			// We skip docs that can't be marshalled
-			// should not happen
 			continue
 		}
 		value := json.RawMessage(bytes)
